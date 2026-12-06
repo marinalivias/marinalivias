@@ -36,6 +36,6 @@ Backend developer building reliable APIs and data-driven systems, now diving int
 </table>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=marinalivias&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=00000000&title_color=C9D1D9&text_color=8B949E&icon_color=8B949E&ring_color=8B949E&cache_seconds=86400" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marinalivias&layout=compact&hide_border=true&langs_count=6&bg_color=00000000&title_color=C9D1D9&text_color=8B949E&cache_seconds=86400" />
+  <img height="170" src="profile/stats.svg" />
+  <img height="170" src="profile/top-langs.svg" />
 </p>
