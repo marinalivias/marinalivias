@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="header.svg" width="100%" alt="Marina | Backend Developer" />
+  <img src="header.svg" width="100%" alt="Marina | Fullstack Developer" />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 <td valign="middle" width="50%">
 
 
-Backend developer building reliable APIs and data-driven systems, now diving into AI and Deep Learning. Outside of code, I’m fascinated by physics and engineering.
+Fullstack developer building reliable APIs and data-driven systems, now diving into AI and Deep Learning. Outside of code, I’m fascinated by physics and engineering.
 
 </td>
 <td valign="middle" width="50%" align="center">

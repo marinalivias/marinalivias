@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" fill="none" role="img" aria-labelledby="t d">
-  <title id="t">Marina | Backend Developer</title>
+  <title id="t">Marina | Fullstack Developer</title>
   <desc id="d">A spacetime grid curved by a mass, with a small particle in orbit around it.</desc>
   <defs>
     <radialGradient id="fade" cx="0.73" cy="0.35294117647058826" r=".36" gradientUnits="objectBoundingBox">
@@ -47,7 +47,7 @@
   <!-- Intro -->
   <text x="70" y="118" style="font-size:14px;fill:#6E7681">// hello, world</text>
   <text x="66" y="176" style="font-family:'Segoe UI', Arial, sans-serif;font-size:56px;font-weight:700;fill:#E6EDF3">Marina</text>
-  <text x="70" y="212" style="font-size:18px;fill:#C9D1D9">backend developer</text>
+  <text x="70" y="212" style="font-size:18px;fill:#C9D1D9">fullstack developer</text>
   <rect class="cursor" x="245" y="198" width="9" height="17" fill="#C9D1D9" />
 
   <text x="982" y="324" text-anchor="end" style="font-size:11px;fill:#484F58">G&#956;&#957; + &#923;g&#956;&#957; = 8&#960;G/c&#8308; T&#956;&#957;</text>
