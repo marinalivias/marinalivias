@@ -12,8 +12,7 @@
 <tr>
 <td valign="middle" width="50%">
 
-
-Fullstack developer interested in building software, exploring new technologies and understanding how things work. Currently expanding my knowledge in AI, Deep Learning and software engineering, with a strong interest in physics.
+Fullstack developer passionate about technology, problem-solving and exploring the intersection of software, AI and physics.
 
 </td>
 <td valign="middle" width="50%" align="center">
