@@ -13,7 +13,7 @@
 <td valign="middle" width="50%">
 
 
-Fullstack developer building reliable APIs and data-driven systems, now diving into AI and Deep Learning. Outside of code, I’m fascinated by physics and engineering.
+Fullstack developer interested in building software, exploring new technologies and understanding how things work. Currently expanding my knowledge in AI, Deep Learning and software engineering, with a strong interest in physics.
 
 </td>
 <td valign="middle" width="50%" align="center">
